@@ -1,15 +1,19 @@
-# music_app
+# Music App
 
-A new Flutter project.
+## Building from source
+Clone the repository
+```bash
+git clone https://github.com/Useless8000B/Music-App.git
+```
+Install dependencies
+```bash
+flutter pub get
+```
 
-
-## Getting Started
-
-## Run the app
-Before running the app, run: 
-`flutter pub get` 
-now you ready to run:
-`flutter run`
+Build the app
+```bash
+flutter build apk --release
+```
 
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
